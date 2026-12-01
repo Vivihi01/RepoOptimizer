@@ -1,4 +1,4 @@
-# REPO Optimizer
+# REPO Optimizer [Tiktok](https://www.tiktok.com/@retracquebec)
 
 **Optimize your PC. Maximize your FPS.**
 
